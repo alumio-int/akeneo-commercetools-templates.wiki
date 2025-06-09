@@ -8,7 +8,7 @@ To do so, we use an Incoming **"Akeneo - Fetch - Categories"** to get data from 
 ![image](https://github.com/user-attachments/assets/903da805-80db-4507-a1ba-537c5efb5a77)
 
 This incoming will create a task inside Alumio with data structured as Alumio base categories.
-There some transformer inside this Incoming before to process the category
+There some transformer inside this Incoming before to process the category:
 1. Akeneo - Prepare convert category - Labels - To localizations.
 2. Akeneo - Convert - Category - To Alumio Base.
 3. Akeneo - Filter - Category.
