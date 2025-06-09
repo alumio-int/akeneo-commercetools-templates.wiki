@@ -15,4 +15,4 @@ This section will explain how to properly fetch all product data from Akeneo. Th
 3. [Fetch children Product Model from Akeneo](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Fetching-children-Product-Model-from-Akeneo) by running the Incoming **"Akeneo - Fetch - Product Models with parent"**.
 4. [Fetching Simple Product from Akeneo](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Fetching-Simple-Product-from-Akeneo) by running the Incoming **"Akeneo - Fetch - Simple products or products without parent"**.
 
-You can make this at once using scheduler in [Automatic fetch complex product data from Akeneo to Alumio](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Automatic-fetching-complex-product-data-from-Akeneo-to-Alumio).
+You can make this at once using scheduler in [Automatic fetch complex product data from Akeneo to Alumio](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Automatic-fetching-product-data-from-Akeneo-to-Alumio).
