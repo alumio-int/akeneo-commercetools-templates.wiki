@@ -8,7 +8,7 @@ The step to do this is by
 You can make this automatically using scheduler in [Automatic categories synchronization setup
 ](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Automatic-categories-synchronization-setup).
 
-The data flow between systems are as follow
+The data flow between systems is as follows:
 * A category created or updated inside the  Akeneo system. (Settings -> Categories)
 * Alumio catches the change from the Incoming **"Akeneo - Fetch - Categories"** and creates a task.
 * Alumio processed the task data to be suited to CommerceTools using the Outgoing **"CommerceTools - Send - Category"**.
