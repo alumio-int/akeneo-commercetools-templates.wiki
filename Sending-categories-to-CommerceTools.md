@@ -22,3 +22,8 @@ The sending in the Outgoing will be processed by the transformer
 
 ### CommerceTools - Check and send - Category.
   * This transformer will check current CommerceTools id from previous iteration of this transformer to determine either we need to create or update the category in the CommerceTools System.
+  * Example of creation payload will look like this
+![image](https://github.com/user-attachments/assets/affeeb79-d728-4d2b-ba5d-1430bd64facf)
+  * Example of the update payload will look like this
+![image](https://github.com/user-attachments/assets/d22fc5be-f60c-4b31-9f1b-ea52aff5e8b7)
+
