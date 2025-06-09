@@ -15,7 +15,10 @@ The sending in the Outgoing will be processed by the transformer
   * This will transform local code looking like "en_US" into "EN-US".
 
 ### CommerceTools - Prepare convert - Category - Parent from Alumio Base Category.
+  * This transformer will check the parent and map it into CommerceTools id.
 
 ### CommerceTools - Convert - Category - from Alumio Base Category.
+  * This transformer will finally convert Category from Alumio Base into CommerceTools.
 
 ### CommerceTools - Check and send - Category.
+  * This transformer will check current CommerceTools id from previous iteration of this transformer to determine either we need to create or update the category in the CommerceTools System.
