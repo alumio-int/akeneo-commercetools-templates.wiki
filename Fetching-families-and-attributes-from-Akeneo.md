@@ -12,7 +12,7 @@ To do so, we use the Incoming **"Akeneo - Fetch - Families and Attributes"** to 
 This incoming will create a task inside Alumio with data structured as Alumio base family.
 There some transformer inside this Incoming before to process this family:
 1. Akeneo - Fetch and convert - Family attributes into Alumio Base attributes.
-2. Akeneo - Filter previous - Category.
+2. Akeneo - Filter previous - Family.
 
 ### Akeneo - Fetch and convert - Family attributes into Alumio Base attributes
 * This transformer will fetch the attributes data inside a family then converting them into Alumio Base attributes.
@@ -27,3 +27,6 @@ The step inside this transformer is as follow
    * **"Akeneo - Convert - Attribute - To Alumio Base Attribute"** this transformer will convert the attribute structure into Alumio Base.
    * **"Akeneo - Map - Type code - To Alumio Base code"** this transformer will convert the attribute code value into Alumio Base.
    * **"Akeneo - Check - Axes - Is Required"** This transformer checks the super attribute using storage Akeneo - Family Variants - Axes that created earlier at **"Akeneo - Fetch and update storage - Family Variants - Axes"**.
+
+### Akeneo - Filter previous - Family
+* This transformer will filter families from the previous iteration to avoid duplication.
