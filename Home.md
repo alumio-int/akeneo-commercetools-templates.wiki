@@ -9,7 +9,7 @@ The Template focuses on using Akeneo and CommerceTools as target applications wi
 
 **Data mapping** includes the following structure:
 
-<img width="791" alt="Screenshot 2025-06-09 at 10 11 20" src="https://github.com/user-attachments/assets/6d8198fd-16bd-4800-a05d-086287a32ec1" />
+<img width="799" alt="Screenshot 2025-06-10 at 09 51 02" src="https://github.com/user-attachments/assets/491c0239-de17-4b36-a7fc-ae7c9056c919" />
 
 
 **API Documentation:**
