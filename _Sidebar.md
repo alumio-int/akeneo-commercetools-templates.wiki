@@ -17,7 +17,7 @@
 * [Automatic product types synchronization setup](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Automatic-product-types-synchronization-setup)
 
 ### Fetching Product Data from Akeneo to Alumio
-* [Introduction](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Fetching-Complex-Product-Data-from-Akeneo-to-Alumio)
+* [Introduction](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Fetching-Product-Data-from-Akeneo-to-Alumio)
 * [Fetching variants of Product from Akeneo](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Fetching-variants-of-Product-from-Akeneo)
 * [Fetching parent Product Model from Akeneo](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Fetching-parent-Product-Model-from-Akeneo)
 * [Fetching children Product Model from Akeneo](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Fetching-children-Product-Model-from-Akeneo)
