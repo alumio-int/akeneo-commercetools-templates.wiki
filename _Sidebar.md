@@ -9,6 +9,13 @@
 * [Sending collection into CommerceTools](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Sending-categories-to-CommerceTools)
 * [Automatic categories synchronization setup](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Automatic-categories-synchronization-setup)
 
+### Synchronization of CommerceTools product types from Akeneo families and attributes
+
+* [Introduction](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Synchronization-of-CommerceTools-product-types-from-Akeneo-families-and-attributes)
+* [Fetching families and attributes from Akeneo](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Fetching-families-and-attributes-from-Akeneo)
+* [Sending product types into CommerceTools](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Sending-product-types-into-CommerceTools)
+* [Automatic product types synchronization setup](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Automatic-product-types-synchronization-setup)
+
 ### Fetching Product Data from Akeneo to Alumio
 * [Introduction](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Fetching-Complex-Product-Data-from-Akeneo-to-Alumio)
 * [Fetching variants of Product from Akeneo](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Fetching-variants-of-Product-from-Akeneo)
