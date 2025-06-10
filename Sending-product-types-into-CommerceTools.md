@@ -21,3 +21,10 @@ There some transformer inside this outgoing to send:
       *  **"CommerceTools - Convert - Lenum from Alumio Base"** Convert Alumio base option into lenum value
 
 ### CommerceTools - Check and send - Product type
+* Check and send they payload for Product Type.
+* It will call other transformer for update process:
+  * **"CommerceTools - Prepare Update - Product type - Check name"** this transformer will check the product type for name change and add to actions.
+  * **"CommerceTools - Prepare Update - Product type - Check description"** this transformer will check the product type for description change and add to actions.
+  * **"CommerceTools - Prepare Update - Product type - Check attributes"** this transformer will check all the attributes for any change and add them into actions. It will call several transformer to achieve this. Because the complexicity of how this work, please contact Alumio if you need any modification.
+
+
