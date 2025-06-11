@@ -13,3 +13,6 @@ The data flow between systems is as follows:
 * Alumio catches the change from the Incoming **"Akeneo - Fetch - Categories"** and creates a task.
 * Alumio processed the task data to be suited to CommerceTools using the Outgoing **"CommerceTools - Send - Category"**.
 * The data is further sent into CommerceTools as category. (Categories -> Category list)
+
+An example about the payload to CommerceTools looks like this
+![image](https://github.com/user-attachments/assets/bdc634ff-01f6-4af2-b9ad-d51436645206)
