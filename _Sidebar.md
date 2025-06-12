@@ -23,3 +23,14 @@
 * [Fetching children Product Model from Akeneo](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Fetching-children-Product-Model-from-Akeneo)
 * [Fetching Simple Products from Akeneo](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Fetching-Simple-Products-from-Akeneo)
 * [Automatic fetching complex product data from Akeneo to Alumio](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Automatic-fetching-product-data-from-Akeneo-to-Alumio)
+
+### Sending Product Data from Alumio to Commercetools
+
+* [Introduction](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Sending-Product-Data-from-Alumio-to-Commercetools-%E2%80%90-Route-Setup)
+* [Configuring the Incoming: Synchronize Products ‐ Fetch Storage Product Model Alumio Base](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Configuring-the-Incoming:-Synchronize-Products-%E2%80%90-Fetch-Storage-Product-Model-Alumio-Base)
+* [Configuring the Route: Synchronize Products ‐ Akeneo to Commercetools](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Commercetools)
+
+
+### The Template Export
+
+* [The Template export](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/The-Template-Export)
