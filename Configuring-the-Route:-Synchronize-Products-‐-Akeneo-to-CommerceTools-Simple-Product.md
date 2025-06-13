@@ -1,6 +1,6 @@
 # Description
 
-In the Route "Synchronize Products ‐ Akeneo to Commercetools Simple Product", There is nothing to setup for Route. Everything will be automatically converted from Alumio Base Product schema to Commercetools Product schema.
+In the Route "Synchronize Products ‐ Akeneo to CommerceTools Simple Product", There is nothing to setup for Route. Everything will be automatically converted from Alumio Base Product schema to CommerceTools Product schema.
 
 ## List of Transformers
 
@@ -21,6 +21,6 @@ There're quite a list of transformers that used for the Incoming and Outgoing pa
 
 | Name | Description |
 | ------------- | ------------- |
-| Transformers: Akeneo to Commercetools Products - Build variants for Alumio Base Simple Product  | Transformer to build variants for simple products |
+| Transformers: Akeneo to CommerceTools Products - Build variants for Alumio Base Simple Product  | Transformer to build variants for simple products |
 | Transformers: CommerceTools - Product - Convert from Alumio Base Product - Conditional - Base Mapping  | This Transformer Checks Whether the product retrieved has children or not before mapping. |
 | CommerceTools - Send - Poducts (Multiple)  | Send the Products into Commercetools (Wrapper) when there're childrens in Akeneo product |
