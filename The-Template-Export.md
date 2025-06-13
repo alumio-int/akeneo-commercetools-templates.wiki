@@ -1,5 +1,5 @@
 # Description
-This guide provides step-by-step instructions on exporting the Akeneo-Commercetools Template in Alumio.
+This guide provides step-by-step instructions on exporting the Akeneo-CommerceTools Template in Alumio.
 
 # Guide
 
