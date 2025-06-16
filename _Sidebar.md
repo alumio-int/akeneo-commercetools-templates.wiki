@@ -29,8 +29,8 @@
 * [Introduction](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Sending-Product-Data-from-Alumio-to-Commercetools-%E2%80%90-Route-Setup)
 * [Configuring the Incoming: Synchronize Products ‐ Fetch Storage Product Model Alumio Base](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Configuring-the-Incoming:-Synchronize-Products-%E2%80%90-Fetch-Storage-Product-Model-Alumio-Base)
 * [Configuring the Incoming: Akeneo - Fetch - Simple products or products without parent](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Configuring-the-Incoming:-Akeneo-Fetch-Simple-Products-or-Product-Without-Parent)
-* [Configuring the Route: Synchronize Products ‐ Akeneo to Commercetools](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Commercetools)
-* [Configuring the Route: Synchronize Products - Akeneo to Commercetools (Simple Product)](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Commercetools-Simple-Product)
+* [Configuring the Route: Synchronize Products ‐ Akeneo to CommerceTools](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Commercetools)
+* [Configuring the Route: Synchronize Products - Akeneo to CommerceTools (Simple Product)](https://github.com/alumio-int/akeneo-commercetools-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Commercetools-Simple-Product)
 
 
 ### The Template Export
