@@ -18,4 +18,4 @@ There're quite a list of transformers that used for the Incoming and Outgoing pa
 | ------------- | ------------- |
 | Transformers: Akeneo to CommerceTools Products - Build variants for Alumio Base Simple Product  | Transformer to build variants for simple products |
 | Transformers: CommerceTools - Product - Convert from Alumio Base Product - Conditional - Base Mapping  | This Transformer Checks Whether the product retrieved has children or not before mapping. |
-| CommerceTools - Send - Poducts (Multiple)  | Send the Products into Commercetools (Wrapper) when there're childrens in Akeneo product |
+| CommerceTools - Send - Poducts (Multiple)  | Send the Products into CommerceTools (Wrapper) when there're childrens in Akeneo product |
