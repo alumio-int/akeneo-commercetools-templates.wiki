@@ -7,5 +7,6 @@
 - Set a schedule expression and enable the configuration;
 - In Alumio, go to **"Integrations → Schedulers → CommerceTools - Send - Collection"**.
 
-![image](https://github.com/user-attachments/assets/c02c0e59-34b0-44cf-8039-0cf4769f841b)
+<img width="1155" height="1045" alt="image" src="https://github.com/user-attachments/assets/6b0f346e-5f16-406d-935a-842b14059ccd" />
+
 - Set a schedule expression and enable the configuration.
