@@ -19,6 +19,7 @@ There some transformer inside this outgoing to send:
    * **"CommerceTools - Convert - Attributes from Alumio Base"** this transformer will convert Alumio base Attributes into CommerceTools Attributes.
    * It will call other transformer to convert the Attributes options if exists:
       *  **"CommerceTools - Convert - Lenum from Alumio Base"** Convert Alumio base option into lenum value
+   * Note : for now all file and image attributes are outside this template scope so they won't be synced
 
 ### CommerceTools - Check and send - Product type
 * Check and send they payload for Product Type.
