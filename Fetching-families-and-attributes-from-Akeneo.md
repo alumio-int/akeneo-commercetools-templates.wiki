@@ -23,7 +23,9 @@ The step inside this transformer is as follow
 3. After we convert the family we need to get the attribute data that attached to this family. We do it by:
    * **"Akeneo - Fetch - Attribute by code"** this transformer will fetch the attribute data from Akeneo.
    * **"Akeneo - Prepare convert - Labels - To localizations"** this transformer will prepare the labels in Alumio Base.
-   * **"Akeneo  - Check and fetch - Attribute options"** this transformer will fetch the options when attribute is simple select or multiselect.
+   * **"Akeneo  - Check and fetch - Attribute options"** 
+      * This transformer will fetch the options from the attribute options when the attribute type is simple select or multiselect.
+      * This transformer will fetch the options from the entity records when the attribute type is reference entity or reference entity 
    * **"Akeneo - Convert - Attribute - To Alumio Base Attribute"** this transformer will convert the attribute structure into Alumio Base.
    * **"Akeneo - Map - Type code - To Alumio Base code"** this transformer will convert the attribute code value into Alumio Base.
    * **"Akeneo - Check - Axes - Is Required"** This transformer checks the super attribute using storage Akeneo - Family Variants - Axes that created earlier at **"Akeneo - Fetch and update storage - Family Variants - Axes"**.
