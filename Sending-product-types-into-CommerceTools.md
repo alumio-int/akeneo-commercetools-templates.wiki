@@ -27,5 +27,6 @@ There some transformer inside this outgoing to send:
   * **"CommerceTools - Prepare Update - Product type - Check name"** this transformer will check the product type for name change and add to actions.
   * **"CommerceTools - Prepare Update - Product type - Check description"** this transformer will check the product type for description change and add to actions.
   * **"CommerceTools - Prepare Update - Product type - Check attributes"** this transformer will check all the attributes for any change and add them into actions. It will call several transformer to achieve this. Because the complexicity of how this work, please contact Alumio if you need any modification.
+  * We found issue about the update process being timeout, this will be enhance in later version
 
 
