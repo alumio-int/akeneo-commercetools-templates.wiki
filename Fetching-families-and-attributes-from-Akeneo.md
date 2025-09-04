@@ -18,7 +18,7 @@ There some transformer inside this Incoming before to process this family:
 * This transformer will fetch the attributes data inside a family then converting them into Alumio Base attributes.
 
 The step inside this transformer is as follow
-1. It will called the transformer **"Akeneo - Fetch and update storage - Family Variants - Axes"** to determine super attribute that would translate to attribute is required in the CommerceTools.
+1. It will called the transformer **"Akeneo - Fetch and update storage - Family Variants - Axes"** to fetch family variant that will determine common attribute and variant attribute if exists.
 2. It will transform the family structure into Alumio Base by calling the transformer **"Akeneo - Prepare convert - Labels - To localizations"** and **"Akeneo - Convert - Family to Alumio Base"**
 3. After we convert the family we need to get the attribute data that attached to this family. We do it by:
    * **"Akeneo - Fetch - Attribute by code"** this transformer will fetch the attribute data from Akeneo.
