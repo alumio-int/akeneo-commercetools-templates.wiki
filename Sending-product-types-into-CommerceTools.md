@@ -21,6 +21,9 @@ There some transformer inside this outgoing to send:
       *  **"CommerceTools - Convert - Lenum from Alumio Base"** Convert Alumio base option into lenum value
    * Note : for now all file and image attributes are outside this template scope so they won't be synced
    * It will also call **"CommerceTools - Convert - Product types attributes from Common Attributes and Variant Attributes"** if there any common attributes and variant attributes to convert them into payload
+   * A simple product that a family doesn't have a variant in Akeneo should only have product level attributes, but this concept doesn't work well in CommerceTools. To accommodate this issue, we provide a solution to customize this into a variant attribute by changing the list that has the value add_attribute_to_become_variant_here. You can build the list here to make it possible to send simple products without family variants into CommerceTools.
+
+<img width="1135" height="499" alt="image" src="https://github.com/user-attachments/assets/c5d7d64b-5975-4f72-96ca-064560b0baea" />
 
 ### CommerceTools - Check and send - Product type
 * Check and send they payload for Product Type.
