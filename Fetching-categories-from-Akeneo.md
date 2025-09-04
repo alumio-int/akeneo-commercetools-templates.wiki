@@ -13,6 +13,7 @@ There some transformer inside this Incoming before to process the category:
 2. Akeneo - Convert - Category - To Alumio Base.
 3. Akeneo - Filter - Category.
 
+
 ### Akeneo - Prepare convert category - Labels - To localizations
   * This is the transformer to convert labels data from Akeneo.
   * Akeneo giving us some labels look like this
@@ -22,6 +23,8 @@ There some transformer inside this Incoming before to process the category:
   * As this structure is not friendly to Shopify we need to convert them to a more workable structure, that is why we use this transformer to transform it into this instead
 
 <img width="205" alt="Screenshot 2025-01-31 at 14 33 22" src="https://github.com/user-attachments/assets/5cacba4b-8fa8-4ba2-b652-dc8a71578722" />
+
+  * You can determine the root category you want to send to CommerceTools by filling the Environment Variable AKENEO_ROOT_CATEGORY, you can also empty this to send all categories inside Akeneo
 
 ### Akeneo - Convert - Category - To Alumio Base
   * This is the transformer to convert the whole category data into Alumio Base data.
