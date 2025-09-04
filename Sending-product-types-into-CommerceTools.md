@@ -11,7 +11,7 @@ There some transformer inside this outgoing to send:
 3. CommerceTools - Check and send - Product type.
 
 ### Alumio Base - Convert Values - Family - Attributes - Options - Localization localeCode into CommerceTools localeCode
-* Convert all localCode into CommerceTools inside the Alumio Base Family and Attributes.
+* Convert all localCode into CommerceTools inside the Alumio Base Family and Attributes (including common attributes and variant attributes if exists).
 
 ### CommerceTools - Convert - Product types from Alumio base Family
 * Convert all localCode into CommerceTools inside the Alumio Base Family and Attributes.
@@ -20,6 +20,7 @@ There some transformer inside this outgoing to send:
    * It will call other transformer to convert the Attributes options if exists:
       *  **"CommerceTools - Convert - Lenum from Alumio Base"** Convert Alumio base option into lenum value
    * Note : for now all file and image attributes are outside this template scope so they won't be synced
+   * It will also call **"CommerceTools - Convert - Product types attributes from Common Attributes and Variant Attributes"** if there any common attributes and variant attributes to convert them into payload
 
 ### CommerceTools - Check and send - Product type
 * Check and send they payload for Product Type.
