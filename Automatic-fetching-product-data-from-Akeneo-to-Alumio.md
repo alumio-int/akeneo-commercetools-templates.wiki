@@ -2,6 +2,6 @@
 
 * In Alumio, go to **"Integrations → Schedulers → Akeneo - Fetch complex products"**
 
-<img width="1075" height="866" alt="image" src="https://github.com/user-attachments/assets/c1c11af8-8f63-46d0-926f-59661c699952" />
+![image](https://github.com/user-attachments/assets/18e4a102-1185-4ede-932e-772d5858c522)
 
 * Set a schedule expression and enable the configuration
